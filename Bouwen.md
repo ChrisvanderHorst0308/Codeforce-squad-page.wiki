@@ -12,7 +12,7 @@ De taak is om een squad-page te maken met behulp van HTML, CSS en JavaScript. De
 Voor het mergen van onze gemaakte taken waren we nog wel even aan het experimenteren. We wisten dat we zonder twijfel in aparte branches moesten gaan werken, anders werd het erg moeilijk om alles naar Git te pushen. Na enkele dagen konden we dan ook onze eerste Pull Request doen. De eerste 'section-team' branch moest eerst gemerged worden zodat er een voorbeeld was waar we overheen konden programmeren. Deze merge was succesvol gelukt, waardoor onze teamleden daarop verder konden gaan werken.
 
 # Individueel
-Ik had als taak knoppen te designen voor de squadpage.
+Ik had als taak knoppen te designen voor de squadpage. Aan de hand van mijn break down schets was het al gouw duidelijk hoe ik dit met HTML en CSS in werking kon brengen.
 
 
 # Samenwerking aspect
